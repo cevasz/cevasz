@@ -2,7 +2,7 @@
 
 <img src="assets/cabecera.png" width="100%" alt="Desarrollador junior en .NET, SQL y aplicaciones móviles. GESPUB Arriendos: 441 de 441 facturas coincidentes.">
 
-Estudio Ingeniería de Sistemas en la Universidad Santo Tomás. Desarrollo aplicaciones web y móviles y he trabajado en migración de software y validación de datos.
+**Desarrollador junior en C#/.NET y SQL Server.** Trabajo en migración de procesos de negocio y desarrollo de aplicaciones web y Android. Estudio Ingeniería de Sistemas en la Universidad Santo Tomás, Tunja.
 
 [Probar Cátedra](https://cevasz.github.io/Catedra/) · [Explorar repositorios](https://github.com/cevasz?tab=repositories)
 
@@ -25,7 +25,7 @@ Importación de horarios universitarios desde PDF y consulta de clases sin conex
 
 ### [Taller Automotriz](https://github.com/cevasz/Taller_Automotriz)
 **Java, Spring Boot y PostgreSQL**<br>
-Inventario, reparaciones, permisos por rol y pruebas de servicios.
+Inventario, reparaciones, permisos por rol y pruebas de servicios. [Ejecutar y probar el proyecto](https://github.com/cevasz/Taller_Automotriz#ejecutar-spring-boot).
 
 ### [Kivo](https://github.com/cevasz/Kivo)
 **Kotlin, Jetpack Compose y Room**<br>
